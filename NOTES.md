@@ -5,3 +5,4 @@
 - tidy up
 - TODO clean this
 - minor wording
+- check perf here
