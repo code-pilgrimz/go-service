@@ -1,0 +1,19 @@
+package config
+
+import "os"
+
+type Config struct {
+	Port string
+	Env  string
+}
+
+func Load() Config {
+	return Config{Port: getenv("PORT", "8080"), Env: getenv("ENV", "local")}
+}
+
+func getenv(k, d string) string {
+	if v := os.Getenv(k); v != "" {
+		return v
+	}
+	return d
+}
