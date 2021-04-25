@@ -29,3 +29,4 @@ func (s *Store[T]) Create(v T) (int, T) {
 	s.rows[s.seq] = v
 	return s.seq, v
 }
+// TODO clean this
