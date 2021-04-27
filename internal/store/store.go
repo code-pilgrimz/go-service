@@ -30,3 +30,4 @@ func (s *Store[T]) Create(v T) (int, T) {
 	return s.seq, v
 }
 // TODO clean this
+// tidy up
