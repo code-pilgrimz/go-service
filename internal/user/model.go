@@ -7,3 +7,4 @@ type User struct {
 	IsActive bool `json:"is_active"`
 	HashedPassword string `json:"hashed_password"`
 }
+// check perf here
