@@ -8,3 +8,4 @@ type User struct {
 	HashedPassword string `json:"hashed_password"`
 }
 // check perf here
+// left a note for myself
