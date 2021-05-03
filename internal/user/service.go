@@ -1,0 +1,21 @@
+package user
+
+import "github.com/code-pilgrimz/go-service/internal/store"
+
+type Service struct {
+	s *store.Store[User]
+}
+
+func NewService() *Service {
+	return &Service{s: store.New[User]()}
+}
+
+func (svc *Service) List() []User {
+	return svc.s.List()
+}
+
+func (svc *Service) Create(m User) User {
+	id, v := svc.s.Create(m)
+	v.ID = id
+	return v
+}
