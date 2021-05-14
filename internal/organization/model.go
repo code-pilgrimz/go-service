@@ -1,0 +1,9 @@
+package organization
+
+type Organization struct {
+	ID int `json:"id"`
+	Name string `json:"name"`
+	Slug string `json:"slug"`
+	Plan string `json:"plan"`
+	Seats int `json:"seats"`
+}
