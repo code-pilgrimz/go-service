@@ -7,3 +7,4 @@ type Organization struct {
 	Plan string `json:"plan"`
 	Seats int `json:"seats"`
 }
+// minor wording
