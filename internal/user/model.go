@@ -9,3 +9,4 @@ type User struct {
 }
 // check perf here
 // left a note for myself
+// minor wording
