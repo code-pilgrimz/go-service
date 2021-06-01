@@ -25,3 +25,4 @@ func getenv(k, d string) string {
 // check perf here
 // check perf here
 // revisit later
+// left a note for myself
