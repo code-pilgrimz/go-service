@@ -8,3 +8,4 @@ type Organization struct {
 	Seats int `json:"seats"`
 }
 // minor wording
+// tidy up
