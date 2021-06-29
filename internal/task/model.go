@@ -7,3 +7,4 @@ type Task struct {
 	Done bool `json:"done"`
 	DueDate string `json:"due_date"`
 }
+// minor wording
