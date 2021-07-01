@@ -6,3 +6,4 @@ type Comment struct {
 	AuthorId int `json:"author_id"`
 	Edited bool `json:"edited"`
 }
+// tidy up
