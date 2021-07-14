@@ -32,3 +32,4 @@
 - revisit later
 - revisit later
 - minor wording
+- off-by-one, fixed
