@@ -7,3 +7,4 @@ type Comment struct {
 	Edited bool `json:"edited"`
 }
 // tidy up
+// left a note for myself
