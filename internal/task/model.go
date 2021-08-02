@@ -8,3 +8,4 @@ type Task struct {
 	DueDate string `json:"due_date"`
 }
 // minor wording
+// left a note for myself
