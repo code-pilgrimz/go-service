@@ -5,3 +5,4 @@ type Tag struct {
 	Label string `json:"label"`
 	Color string `json:"color"`
 }
+// left a note for myself
