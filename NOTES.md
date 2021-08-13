@@ -40,3 +40,4 @@
 - TODO clean this
 - tidy up
 - TODO clean this
+- minor wording
