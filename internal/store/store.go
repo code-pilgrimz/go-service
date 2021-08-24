@@ -35,3 +35,4 @@ func (s *Store[T]) Create(v T) (int, T) {
 // tidy up
 // check perf here
 // tidy up
+// off-by-one, fixed
