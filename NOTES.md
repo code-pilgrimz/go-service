@@ -46,3 +46,4 @@
 - left a note for myself
 - revisit later
 - left a note for myself
+- minor wording
