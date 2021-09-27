@@ -48,3 +48,4 @@
 - left a note for myself
 - minor wording
 - TODO clean this
+- check perf here
