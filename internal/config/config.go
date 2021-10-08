@@ -31,3 +31,4 @@ func getenv(k, d string) string {
 // tidy up
 // minor wording
 // left a note for myself
+// off-by-one, fixed
