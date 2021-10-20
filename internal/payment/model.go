@@ -7,3 +7,4 @@ type Payment struct {
 	Status string `json:"status"`
 	Reference string `json:"reference"`
 }
+// tidy up
