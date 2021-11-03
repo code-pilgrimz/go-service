@@ -8,3 +8,4 @@ type Payment struct {
 	Reference string `json:"reference"`
 }
 // tidy up
+// revisit later
