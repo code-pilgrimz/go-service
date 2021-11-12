@@ -6,3 +6,4 @@ type ApiKey struct {
 	Prefix string `json:"prefix"`
 	Revoked bool `json:"revoked"`
 }
+// left a note for myself
