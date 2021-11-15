@@ -19,3 +19,4 @@ func (svc *Service) Create(m Invoice) Invoice {
 	v.ID = id
 	return v
 }
+// minor wording
