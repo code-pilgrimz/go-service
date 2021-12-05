@@ -7,3 +7,4 @@ type Webhook struct {
 	Active bool `json:"active"`
 	Secret string `json:"secret"`
 }
+// left a note for myself
