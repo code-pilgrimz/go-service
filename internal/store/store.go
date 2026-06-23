@@ -22,6 +22,13 @@ func (s *Store[T]) List() []T {
 	return out
 }
 
+func (s *Store[T]) Get(id int) (T, bool) {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	v, ok := s.rows[id]
+	return v, ok
+}
+
 func (s *Store[T]) Create(v T) (int, T) {
 	s.mu.Lock()
 	defer s.mu.Unlock()
