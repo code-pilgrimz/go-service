@@ -14,6 +14,10 @@ func (svc *Service) List() []User {
 	return svc.s.List()
 }
 
+func (svc *Service) Get(id int) (User, bool) {
+	return svc.s.Get(id)
+}
+
 func (svc *Service) Create(m User) User {
 	id, v := svc.s.Create(m)
 	v.ID = id
